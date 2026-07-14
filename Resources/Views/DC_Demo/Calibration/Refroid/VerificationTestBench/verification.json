@@ -1,0 +1,25 @@
+{
+  "stickies" : [ ],
+  "stickyPositions" : [ ],
+  "plots" : [ {
+    "variables" : [ "ActualData_W.y[2]", "CDU.summary.Q_flow_FWS" ],
+    "independentVariable" : "time",
+    "x" : -87.5,
+    "y" : -42.96,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 2",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Q (Actual vs Sim)"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  } ],
+  "version" : "1",
+  "name" : "Verification"
+}

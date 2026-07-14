@@ -1,0 +1,64 @@
+{
+  "version" : "2",
+  "id" : "254845d0-957f-4b7e-9efb-20fa507a04b7",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "dynamic",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "final_time" : 10000,
+            "start_time" : 0
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true,
+            "tolerance" : 1.0E-6
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ {
+          "name" : "Tset_FWS_out",
+          "expression" : "range(280,288,3)"
+        }, {
+          "name" : "m_flow_Rack_Air",
+          "expression" : "20"
+        }, {
+          "name" : "m_flow_FWS",
+          "expression" : "15"
+        }, {
+          "name" : "m_flow_CW",
+          "expression" : "20"
+        } ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-07-02 18:09:14.926373287",
+    "lastModified" : "2026-07-02T18:12:47.226775082Z",
+    "name" : "TSetWithOptmFlow"
+  }
+}

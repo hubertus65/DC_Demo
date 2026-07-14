@@ -1,0 +1,57 @@
+{
+  "version" : "2",
+  "id" : "ee808ab1-dad1-4814-9305-eef45144d66d",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "dynamic",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "final_time" : 10,
+            "start_time" : 0
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ {
+          "name" : "CDU.performanceData.r_TCS",
+          "expression" : "1.44385e-03"
+        }, {
+          "name" : "CDU.performanceData.r_FWS",
+          "expression" : "0.99855614"
+        } ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-06-09 15:27:19.757437265",
+    "lastModified" : "2026-06-09T15:40:54.775748212Z",
+    "name" : "Modified_Verif"
+  }
+}

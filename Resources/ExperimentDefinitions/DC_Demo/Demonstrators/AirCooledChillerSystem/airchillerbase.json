@@ -1,0 +1,55 @@
+{
+  "version" : "2",
+  "id" : "99ae8528-fcb5-44af-adc4-dc7594f3d177",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "dynamic",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "final_time" : 9000,
+            "start_time" : 0
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true,
+            "tolerance" : 1.0E-7
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ {
+          "name" : "chiller.TSet",
+          "expression" : "277.59444444444444444444"
+        } ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-07-14 17:54:38.815419586",
+    "lastModified" : "2026-07-14T18:11:08.760756396Z",
+    "name" : "AirChillerBase"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "stickies" : [ "summary.Q_Total_cooling", "summary.Q_CDU", "summary.Total_ITLoad", "summary.P_Total", "summary.COP_Chiller", "summary.coolingMode", "summary.PUE", "ITLoad_perRack.y", "m_flow_CW", "Total_m_flow_FWS", "Tset_FWS_supply", "m_flow_FWS", "m_flow_RDHx_FWS", "m_flow_CRAH", "m_flow_TCS", "m_flow_RDHx_air", "FWS_split.portA.m_flow", "FWS_split.portB[1].m_flow", "FWS_split.portB[2].m_flow", "FWS_split.portB[3].m_flow" ],
+  "stickyPositions" : [ {
+    "component" : "ITLoad",
+    "x" : 71.14,
+    "y" : -199.85
+  }, {
+    "component" : "summary",
+    "x" : -139.76,
+    "y" : 461.42
+  }, {
+    "component" : "FWS_split",
+    "x" : 217.02,
+    "y" : 145.23
+  } ],
+  "plots" : [ {
+    "variables" : [ "summary.PUE" ],
+    "independentVariable" : "time",
+    "x" : -815.06,
+    "y" : 147.0,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 1",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "PUE"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "summary.coolingMode" ],
+    "independentVariable" : "time",
+    "x" : -845.96,
+    "y" : -166.56,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 2",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "CoolingMode"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "summary.T_CW_return", "summary.T_CW_supply" ],
+    "independentVariable" : "time",
+    "x" : -416.3,
+    "y" : -274.79,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 3",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Condenser water (CW)"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "summary.T_FWS_return", "summary.T_FWS_supply" ],
+    "independentVariable" : "time",
+    "x" : 4.35,
+    "y" : -274.14,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 4",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Facility water (FWS)"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "summary.T_TCS_return", "summary.T_TCS_supply" ],
+    "independentVariable" : "time",
+    "x" : -437.5,
+    "y" : -534.56,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 5",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Technical coolant (TCS)"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  } ],
+  "version" : "1",
+  "name" : "Summary"
+}

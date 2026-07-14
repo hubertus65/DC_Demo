@@ -1,0 +1,11 @@
+{
+  "stickies" : [ "CDU.summary.Q_flow_FWS", "CDU.summary.T_FWS_in", "CDU.summary.T_FWS_out", "CDU.summary.T_TCS_in", "CDU.summary.T_TCS_out", "CDU.summary.m_flow_TCS", "CDU.summary.m_flow_FWS" ],
+  "stickyPositions" : [ {
+    "component" : "CDU",
+    "x" : -101.44,
+    "y" : 135.36
+  } ],
+  "plots" : [ ],
+  "version" : "1",
+  "name" : "Summary"
+}

@@ -1,0 +1,29 @@
+{
+  "stickies" : [ "CDU.summary.dp_FWS", "CDU.summary.dp_TCS", "CDU.summary.m_flow_FWS", "CDU.summary.m_flow_TCS", "CDU.summary.Q_flow_FWS", "CDU.summary.T_FWS_in", "CDU.summary.T_FWS_out", "CDU.summary.T_TCS_in", "CDU.summary.T_TCS_out" ],
+  "stickyPositions" : [ {
+    "component" : "CDU",
+    "x" : -113.98,
+    "y" : 96.8
+  } ],
+  "plots" : [ {
+    "variables" : [ "CDU.summary.Q_flow_FWS", "ActualData_W2_ATD4.y[3]" ],
+    "independentVariable" : "CDU.summary.m_flow_FWS",
+    "x" : -158.68,
+    "y" : 16.5,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 1",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "W3- massflow FWS vs Q (actual, simu)"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  } ],
+  "version" : "1",
+  "name" : "W3"
+}

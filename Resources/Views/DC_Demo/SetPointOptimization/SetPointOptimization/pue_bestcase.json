@@ -1,0 +1,95 @@
+{
+  "stickies" : [ "m_flow_CT_air", "m_flow_CW", "m_flow_FWS", "m_flow_Rack_Air" ],
+  "stickyPositions" : [ {
+    "component" : "aggregatePowerConsumptions",
+    "x" : 347.59,
+    "y" : 279.74
+  }, {
+    "component" : "Chiller_FWS_out",
+    "x" : -142.93,
+    "y" : -12.92
+  }, {
+    "component" : "CW_Supply",
+    "x" : -152.89,
+    "y" : 111.99
+  }, {
+    "component" : "CW_return",
+    "x" : 90.96,
+    "y" : 40.96
+  }, {
+    "component" : "air_out",
+    "x" : 97.73,
+    "y" : -100.76
+  }, {
+    "component" : "air_in",
+    "x" : -124.46,
+    "y" : -84.47
+  }, {
+    "component" : "chillerWSEplant.cwSplit",
+    "x" : -102.81,
+    "y" : 48.4
+  }, {
+    "component" : "chillerWSEplant.chiller",
+    "x" : -75.99,
+    "y" : 17.6
+  }, {
+    "component" : "chillerWSEplant.summary",
+    "x" : -29.05,
+    "y" : 86.9
+  }, {
+    "component" : "chillerWSEplant.WSE",
+    "x" : 15.64,
+    "y" : 20.9
+  }, {
+    "component" : "chillerWSEplant",
+    "x" : -345.6,
+    "y" : 69.3
+  }, {
+    "component" : "rack",
+    "x" : -181.2,
+    "y" : -121.7
+  } ],
+  "plots" : [ {
+    "variables" : [ "chillerWSEplant.coolingMode" ],
+    "independentVariable" : "time",
+    "x" : -628.97,
+    "y" : -91.03,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 32",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "CoolingMode"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "aggregatePowerConsumptions.PUE_average" ],
+    "independentVariable" : "time",
+    "x" : -546.0,
+    "y" : 400.64,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 34",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "yaxis" : {
+          "autorange" : false,
+          "range" : [ 0.9988627294902303, 1.1083602624544409 ]
+        },
+        "title" : {
+          "text" : "PUE"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  } ],
+  "version" : "1",
+  "name" : "PUE_BestCase"
+}

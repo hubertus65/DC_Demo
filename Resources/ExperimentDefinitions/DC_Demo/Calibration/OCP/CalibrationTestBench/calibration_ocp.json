@@ -1,0 +1,88 @@
+{
+  "version" : "2",
+  "id" : "f91bff1e-c9e3-4bf6-b71e-9e2a0adb5839",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "Calibration._calibrate",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 10
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : " Default Dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 1
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : "Calibration._calibrate",
+          "parameters" : {
+            "baseline_result" : "",
+            "calibration_parameters" : [ "CDU.performanceData.r_TCS", "CDU.performanceData.UA_corr", "CDU.performanceData.n_mu_TCS", "CDU.performanceData.n_mu_FWS", "CDU.performanceData.CF_Friction_FWS", "CDU.performanceData.CF_Friction_TCS", "CDU.performanceData.r_FWS" ],
+            "ftol" : 0.001,
+            "max_fail" : 0,
+            "max_iter" : 500,
+            "output" : "calibration",
+            "reference_result" : "",
+            "reference_variables" : [ "CDU.summary.Q_flow_FWS", "CDU.summary.dp_FWS", "CDU.summary.dp_TCS" ],
+            "xtol" : 0.001
+          },
+          "simulationOptions" : { },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false,
+            "load_resources_at_runtime" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-05-13 07:33:58.076132204",
+    "lastModified" : "2026-05-15T10:41:44.561201355Z",
+    "name" : "Calibration_OCP"
+  }
+}

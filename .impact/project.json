@@ -1,0 +1,76 @@
+{
+  "name": "DC_Demo",
+  "format": "1.0.0",
+  "dependencies": [
+    {
+      "name": "Calibration",
+      "versionSpecifier": "1.4.0+build.21"
+    },
+    {
+      "name": "LiquidCooling",
+      "versionSpecifier": "4.0.0+build.20"
+    },
+    {
+      "name": "Modelon",
+      "versionSpecifier": "7.0.0+build.30"
+    },
+    {
+      "name": "VaporCycle",
+      "versionSpecifier": "5.0.0+build.22"
+    },
+    {
+      "name": "Modelica",
+      "versionSpecifier": "4.1.0"
+    },
+    {
+      "name": "DataCenter",
+      "versionSpecifier": "2.0.0+build.6"
+    }
+  ],
+  "content": [
+    {
+      "relpath": "Resources/Views",
+      "contentType": "VIEWS",
+      "defaultDisabled": false,
+      "id": "ef95b16cb3e84615972c233af3a6089d"
+    },
+    {
+      "relpath": "Resources/Favorites",
+      "contentType": "FAVORITES",
+      "defaultDisabled": false,
+      "id": "e6bb648bfc114e07bb5e7da6f2fddad8"
+    },
+    {
+      "relpath": "Resources/CustomFunctions",
+      "contentType": "CUSTOM_FUNCTIONS",
+      "defaultDisabled": false,
+      "id": "5348bffbc30e4e9dbc320cb2798613ad"
+    },
+    {
+      "relpath": "Resources/Custom",
+      "contentType": "GENERIC",
+      "defaultDisabled": false,
+      "id": "95149e648bac49d09442b09495dead74"
+    },
+    {
+      "relpath": "ReferenceResults",
+      "contentType": "REFERENCE_RESULTS",
+      "defaultDisabled": false,
+      "id": "95e3587158834b51b74c438a5a449fb8"
+    },
+    {
+      "relpath": "Resources/ExperimentDefinitions",
+      "contentType": "EXPERIMENT_DEFINITIONS",
+      "defaultDisabled": false,
+      "id": "0fe830343f05494eb79211cdc9ef2425"
+    },
+    {
+      "relpath": "DC_Demo",
+      "contentType": "MODELICA",
+      "name": "DC_Demo",
+      "defaultDisabled": false,
+      "id": "a07dff076ebc48809221061c2a2a7b43"
+    }
+  ],
+  "executionOptions": []
+}

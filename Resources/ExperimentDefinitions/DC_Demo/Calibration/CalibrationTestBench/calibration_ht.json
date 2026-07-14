@@ -1,0 +1,88 @@
+{
+  "version" : "2",
+  "id" : "14f1f963-6849-45b2-b485-a0a2f6f85d1d",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "Calibration._calibrate",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 10
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : " Default Dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 1
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : "Calibration._calibrate",
+          "parameters" : {
+            "baseline_result" : "dc_demo_calibration_calibrationtestbench_20260611_124043_3ac9e19/case_1",
+            "calibration_parameters" : [ "CDU.performanceData.n_mu_TCS", "CDU.performanceData.n_mu_FWS", "CDU.performanceData.UA_corr" ],
+            "ftol" : 0.01,
+            "max_fail" : 0,
+            "max_iter" : 400,
+            "output" : "calibration",
+            "reference_result" : "dc_demo_calibration_calibrationtestbench_20260611_124229_9deea22",
+            "reference_variables" : [ "CDU.summary.Q_flow_FWS" ],
+            "xtol" : 0.01
+          },
+          "simulationOptions" : { },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false,
+            "load_resources_at_runtime" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-04-20 11:52:01.443187754",
+    "lastModified" : "2026-06-11T14:44:53.268214996Z",
+    "name" : "Calibration_HT"
+  }
+}

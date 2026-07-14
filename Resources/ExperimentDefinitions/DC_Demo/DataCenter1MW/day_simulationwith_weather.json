@@ -1,0 +1,97 @@
+{
+  "version" : "2",
+  "id" : "b730ab92-c28e-409e-af08-ce4321243928",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ {
+          "type" : "view",
+          "value" : "Summary"
+        }, {
+          "type" : "text",
+          "value" : "atmAir_supply.*"
+        }, {
+          "type" : "text",
+          "value" : "coolingTower.summary.T_sec_in"
+        }, {
+          "type" : "text",
+          "value" : "coolingTower.summary.T_sec_out"
+        }, {
+          "type" : "text",
+          "value" : "Rack1.summary.T_out_air"
+        }, {
+          "type" : "text",
+          "value" : "Rack1.summary.T_in_air"
+        }, {
+          "type" : "text",
+          "value" : "CDU.summary.T_TCS_in"
+        }, {
+          "type" : "text",
+          "value" : "CDU.summary.T_TCS_out"
+        }, {
+          "type" : "text",
+          "value" : "chillerWSEplant.summary.T_total_FWS_in"
+        }, {
+          "type" : "text",
+          "value" : "chillerWSEplant.summary.T_total_FWS_out"
+        }, {
+          "type" : "text",
+          "value" : "chillerWSEplant.summary.T_total_CW_out"
+        }, {
+          "type" : "text",
+          "value" : "chillerWSEplant.summary.T_total_CW_in"
+        }, {
+          "type" : "text",
+          "value" : "temperatureVisualization.*"
+        } ],
+        "selectedType" : "dynamic",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "final_time" : 86400,
+            "start_time" : 0
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 1
+          },
+          "solverOptions" : {
+            "store_event_points" : true,
+            "tolerance" : 1.0E-7
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ {
+          "name" : "atmAir_supply.use_T_in",
+          "expression" : "true"
+        }, {
+          "name" : "atmAir_supply.m_flow",
+          "expression" : "35"
+        } ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-04-29 09:46:03.17785451",
+    "lastModified" : "2026-07-02T14:48:16.787204617Z",
+    "name" : "Day_simulationWith_Weather"
+  }
+}

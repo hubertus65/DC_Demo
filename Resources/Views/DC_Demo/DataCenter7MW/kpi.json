@@ -1,0 +1,169 @@
+{
+  "stickies" : [ ],
+  "stickyPositions" : [ ],
+  "plots" : [ {
+    "variables" : [ "aggregatePowerConsumptions.PUE_average" ],
+    "independentVariable" : "time",
+    "x" : -187.04,
+    "y" : 576.27,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 7",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "PUE"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "HT_chillerWSE.coolingMode" ],
+    "independentVariable" : "time",
+    "x" : -807.41,
+    "y" : 422.81,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 6",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "HTChiller_coolingMode"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "FanWall1_2.summary.Q_flow_FWS" ],
+    "independentVariable" : "time",
+    "x" : 785.9,
+    "y" : 12.36,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 17",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Fanwall_Q"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "CDU1.summary.Q_flow_FWS" ],
+    "independentVariable" : "time",
+    "x" : -1238.27,
+    "y" : -25.17,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 18",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "CDU_Q"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "T_HT_FWS_supply.y", "T_HT_FWS_return.y" ],
+    "independentVariable" : "time",
+    "x" : -795.17,
+    "y" : 198.57,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 8",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "HTChiller_Temp"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "T_LT_FWS_supply.y", "T_LT_FWS_return.y" ],
+    "independentVariable" : "time",
+    "x" : 364.35,
+    "y" : 296.96,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 9",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "LTChiller_Temp"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "T_air_hotAisle_A.y", "T_air_coldAisle_A.y" ],
+    "independentVariable" : "time",
+    "x" : 364.35,
+    "y" : 21.61,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 10",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Fanwall_Temp"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "T_TCS_supply_CDU1.y", "T_TCS_return_CDU1.y" ],
+    "independentVariable" : "time",
+    "x" : -805.34,
+    "y" : -33.04,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 14",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "TCS_Temp"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  }, {
+    "variables" : [ "coldAisle_A.summary.T", "hotAisle_A.summary.T" ],
+    "independentVariable" : "time",
+    "x" : 362.05,
+    "y" : -253.59,
+    "width" : 500.0,
+    "height" : 300.0,
+    "title" : "Plot 11",
+    "config" : {
+      "type" : "LINE",
+      "layout" : {
+        "title" : {
+          "text" : "Aisle_Temp"
+        }
+      },
+      "common" : { },
+      "variables" : { }
+    }
+  } ],
+  "version" : "1",
+  "name" : "KPI"
+}

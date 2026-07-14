@@ -1,0 +1,88 @@
+{
+  "version" : "2",
+  "id" : "f5d46465-c46e-4f85-94c9-bdd93b6aaf92",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "Calibration._calibrate",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 10
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : {
+            "store_event_points" : true
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : " Default Dynamic",
+          "parameters" : {
+            "startTime" : 0,
+            "stopTime" : 1
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 500
+          },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        }, {
+          "type" : "Calibration._calibrate",
+          "parameters" : {
+            "baseline_result" : "dc_demo_calibration_vertiv_ashrae_w3_20260608_220907_68c6dda/case_1",
+            "calibration_parameters" : [ "CDU.performanceData.r_TCS", "CDU.performanceData.UA_corr", "CDU.performanceData.n_mu_TCS", "CDU.performanceData.n_mu_FWS" ],
+            "ftol" : 0.001,
+            "max_fail" : 0,
+            "max_iter" : 400,
+            "output" : "calibration",
+            "reference_result" : "dc_demo_calibration_vertiv_ashrae_w3_20260608_221229_6cf60ef",
+            "reference_variables" : [ "CDU.summary.Q_flow_FWS" ],
+            "xtol" : 0.001
+          },
+          "simulationOptions" : { },
+          "solverOptions" : { },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : false,
+            "include_protected_variables" : false,
+            "load_resources_at_runtime" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-06-08 22:10:12.207167418",
+    "lastModified" : "2026-06-08T22:14:31.636612689Z",
+    "name" : "MyCalibration"
+  }
+}

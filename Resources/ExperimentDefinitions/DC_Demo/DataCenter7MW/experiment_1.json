@@ -1,0 +1,51 @@
+{
+  "version" : "2",
+  "id" : "ab3dc2af-948c-4f61-89e1-edb99dd4e4ca",
+  "experiment" : {
+    "base" : {
+      "analysis" : {
+        "variableFilters" : [ ],
+        "selectedType" : "dynamic",
+        "choices" : [ {
+          "type" : "dynamic",
+          "parameters" : {
+            "final_time" : 5000,
+            "start_time" : 0
+          },
+          "simulationOptions" : {
+            "dynamic_diagnostics" : false,
+            "ncp" : 50
+          },
+          "solverOptions" : {
+            "store_event_points" : false
+          },
+          "compilerOptions" : {
+            "generate_html_diagnostics" : true,
+            "include_protected_variables" : false
+          },
+          "runtimeOptions" : { }
+        } ],
+        "expansion" : {
+          "discreteAlgorithm" : {
+            "noOfSamples" : 0,
+            "seed" : 0
+          },
+          "continuousAlgorithm" : {
+            "type" : "SOBOL",
+            "noOfSamples" : 10,
+            "seed" : 0
+          }
+        }
+      },
+      "modifiers" : {
+        "initializeFrom" : "",
+        "variables" : [ ]
+      }
+    }
+  },
+  "metadata" : {
+    "created" : "2026-05-26 12:00:05.429510311",
+    "lastModified" : "2026-07-02T14:19:48.196309880Z",
+    "name" : "Experiment 1"
+  }
+}
