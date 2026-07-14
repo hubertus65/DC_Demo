@@ -4,12 +4,18 @@
   "experiment" : {
     "base" : {
       "analysis" : {
-        "variableFilters" : [ ],
+        "variableFilters" : [ {
+          "type" : "text",
+          "value" : "aggregatePowerConsumptions.*"
+        }, {
+          "type" : "text",
+          "value" : "chiller.*"
+        } ],
         "selectedType" : "dynamic",
         "choices" : [ {
           "type" : "dynamic",
           "parameters" : {
-            "final_time" : 9000,
+            "final_time" : 10000,
             "start_time" : 0
           },
           "simulationOptions" : {
@@ -40,16 +46,13 @@
       },
       "modifiers" : {
         "initializeFrom" : "",
-        "variables" : [ {
-          "name" : "chiller.TSet",
-          "expression" : "277.59444444444444444444"
-        } ]
+        "variables" : [ ]
       }
     }
   },
   "metadata" : {
     "created" : "2026-07-14 17:54:38.815419586",
-    "lastModified" : "2026-07-14T18:11:08.760756396Z",
+    "lastModified" : "2026-07-14T18:17:16.555619878Z",
     "name" : "AirChillerBase"
   }
 }

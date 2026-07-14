@@ -1,6 +1,6 @@
 within DC_Demo.Demonstrators;
 model AirCooledChillerSystem
-  "Air-cooled chiller plant with CRAH units and three IT racks, additional Experiments"
+  "Air-cooled chiller plant with CRAH units and three IT racks"
   extends .Modelon.Icons.Experiment;
   extends DataCenter.Examples.Template.VisualizationBase(visualization_option = LiquidCooling.Utilities.Choices.VisualizationOption.TemperatureVisualization);
   replaceable package MediumFacility =

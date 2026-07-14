@@ -1,0 +1,11 @@
+{
+  "stickies" : [ "chiller.TSet" ],
+  "stickyPositions" : [ {
+    "component" : "chiller",
+    "x" : 8.24,
+    "y" : 94.5
+  } ],
+  "plots" : [ ],
+  "version" : "1",
+  "name" : "MyView"
+}
